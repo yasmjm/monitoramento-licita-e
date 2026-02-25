@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1771959046959,
+      "tag": "0000_fancy_colleen_wing",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1771959471451,
+      "tag": "0001_fair_sunspot",
+      "breakpoints": true
+    }
+  ]
+}
